@@ -137,3 +137,11 @@
 - 博客详情统一采用 `/blog/<blog-title-slug>/`；文章链接显示 `Read blog`；发布数据只接受合法 slug，未发布内容仍为空。
 - 详细架构与后续语言版 SEO URL、canonical、hreflang 和自动发布约束记录在 `docs/SD-I18N-001-locale-and-blog-url-architecture.md`。
 - 保留现有三色风格与顶部 Home / Services / Industries / Projects / Blog / About 框架；无新增虚构文章、未授权自动发布或外部业务变更。
+
+
+## 2026-12-22 · Digital 对外品牌域名替换（DNS 待完成）
+- 用户明确不允许客户看到托管平台的默认域名，网站应对外使用自有品牌地址。
+- 在已归属的 `samiyahgroup.com` 域名下，将 `digital.samiyahgroup.com` 添加到 Samiyah Digital Vercel 项目；项目域名记录 `verified=true`，不代表 DNS 已生效。
+- 检查阿里云/HiChina DNS 记录：`digital` 子域名尚无 CNAME/A，Vercel 回报 misconfigured。应由 DNS 管理员在阿里云解析添加 CNAME `digital` → `e81cdb3c80367654.vercel-dns-016.com`，不改根域名或其他业务的现有记录；添加后再验证 HTTPS 和真实可用性。
+- Blog SEO canonical、Open Graph URL、JSON-LD 已预置 `https://digital.samiyahgroup.com/blog/`，须待正式 DNS 生效后再视作上线验收；首页/About 未含旧预览地址的绝对链接。
+- 未通过 DNS 验证之前，不将品牌域名宣传为已正式连通，不主动删除旧技术预览地址以免中断访问。
