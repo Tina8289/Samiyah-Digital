@@ -68,3 +68,9 @@
 - 补充交付原则：Security by Design、Quality Assurance、Client Collaboration、Long-term Support。
 - 将首页下方原有的四步流程移除，改为简短公司介绍，避免重复；独立 /about/ 完整公司介绍不变。
 - 交付流程属于可供客户理解的标准框架，不构成已完成项目、认证或服务等级保证。仅修改 Digital 仓库与关联预览站。
+
+## 2026-12-22 · 模块背景和字体颜色审查
+- 检查首页 Services、Enterprise IT & Security、Industry Solutions、How We Deliver、Projects、About、Contact 的明暗层级和字体可读性。
+- 主要调整：深色正文统一蓝黑色，辅助文字提高对比度；How We Deliver 白底配淡蓝卡片；Projects 改浅灰蓝背景以区分与交付模块；About 改为白底、Contact 使用浅灰蓝衬托深色 CTA。
+- 修复 Industry Solutions 辅助文案及交付备注的低对比度，保留标题、内容、导航、顺序和图片。
+- 修改范围限于 Digital 独立预览站及文档；仍需后续真实浏览器多屏视觉验收。
