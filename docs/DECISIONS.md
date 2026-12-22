@@ -129,3 +129,11 @@
 - 新增 `/blog/posts.json` 作为已审核发布文章索引，当前为空（不编造文章）；新增 `docs/SD-BLOG-001-seo-publishing-contract.md` 明确文章字段、审核闸门、HTML 页面、内链、站点地图、GSC/GA4 跟踪及未来自动化接口。
 - 此次只建设博客页面与自动发布对接规范；**尚未建立 CMS、自动写文/自动发布/索引自动化**，不得误报已上线这些能力。
 - 仅写入 Samiyah-Digital 独立仓库，不与卫浴、工程等业务混合。
+
+
+## 2026-12-22 · 全站语言选择逻辑与博客标题网址
+- 用户要求优先设置整个网站的语言框架，并明确不要以 `article` 作为博客固定路径名；每篇博客的 URL 应直接由该篇博客的标题生成唯一稳定 slug。
+- 新增 `/assets/site-locale.js`，由首页、About、Blog 共用；跨页保存 `sd-selected-language`，尝试按选择恢复第三方机器翻译；不宣称已生成独立语言版 HTML。
+- 博客详情统一采用 `/blog/<blog-title-slug>/`；文章链接显示 `Read blog`；发布数据只接受合法 slug，未发布内容仍为空。
+- 详细架构与后续语言版 SEO URL、canonical、hreflang 和自动发布约束记录在 `docs/SD-I18N-001-locale-and-blog-url-architecture.md`。
+- 保留现有三色风格与顶部 Home / Services / Industries / Projects / Blog / About 框架；无新增虚构文章、未授权自动发布或外部业务变更。
