@@ -61,3 +61,10 @@
 - 参考网站的 99.5%、10 倍、40% 等数据未获独立验证，因此不复制其效果指标；不复用其产品配图、客户业绩或原文，图片继续使用现有来源的行业示意素材。
 - 医疗和金融场景需遵守相关安全及合规约束；本次为服务概念展示，并非专业能力或效果承诺。
 - 本次仅修改 Samiyah-Digital 独立预览网站及决策日志，不触及其他业务仓库。
+
+## 2026-12-22 · 六阶段交付流程正式加入首页
+- 用户批准将 HOW WE DELIVER / Our Delivery Process 增加到首页 Industry Solutions 后、Projects & Demos 前。
+- 六阶段：Discovery & Assessment、Solution Architecture & Planning、Development & Integration、Testing & Quality Assurance、Deployment & Handover、Maintenance & Optimization。
+- 补充交付原则：Security by Design、Quality Assurance、Client Collaboration、Long-term Support。
+- 将首页下方原有的四步流程移除，改为简短公司介绍，避免重复；独立 /about/ 完整公司介绍不变。
+- 交付流程属于可供客户理解的标准框架，不构成已完成项目、认证或服务等级保证。仅修改 Digital 仓库与关联预览站。
