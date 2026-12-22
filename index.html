@@ -45,6 +45,31 @@
 .about-short-note{color:#68758b;font-size:14px;margin:0}
 @media(max-width:900px){.delivery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.delivery-principles{align-items:flex-start;flex-direction:column}}
 @media(max-width:580px){.delivery-grid{grid-template-columns:1fr}.delivery-card{min-height:0;padding:23px}.delivery-principles{padding:18px}.delivery-principles-items span{font-size:11px}}
+/* SD-DESIGN-20261222: section color hierarchy and readable text */
+:root{--section-title:#172446;--section-body:#46556d;--section-muted:#52617b;--section-accent:#3447a8}
+#services,#delivery,#about,#projects,#industries{color:var(--section-title)}
+#services .sectiontop h2,#industries .sectiontop h2,#delivery .sectiontop h2,#projects .sectiontop h2,#about .sectiontop h2{color:var(--section-title)}
+#services .sectiontop .desc,#industries .sectiontop .desc,#delivery .sectiontop .desc,#projects .sectiontop .desc,#about .sectiontop .desc{color:var(--section-body)}
+#services .kicker,#delivery .kicker,#projects .kicker,#about .kicker{color:var(--section-accent)}
+#industries .industry-headline span{color:var(--section-accent)!important}
+#services .card h3{color:var(--section-title)}
+#services .card p{color:var(--section-body)}
+#industries .solution-body p{color:var(--section-body)}
+#industries .industry-disclaimer{color:#53617a}
+#delivery{background:#fff;border-top:1px solid #e3e9f4;border-bottom:1px solid #e3e9f4}
+#delivery .delivery-card{background:#f8faff;border-color:#dce5f2}
+#delivery .delivery-card h3{color:var(--section-title)}
+#delivery .delivery-card p{color:var(--section-body)}
+#delivery .delivery-num{color:#3447a8}
+#delivery .delivery-principles-heading{color:#3447a8}
+#delivery .delivery-note{color:#52617b}
+#projects{background:#f5f7fc}
+#projects .demo{color:#fff}
+#projects .demo h2{color:#fff}
+#about{background:#fff}
+#about .about-short-note{color:var(--section-body)}
+#contact{background:#f5f7fc}
+#contact .cta,#contact .cta h2{color:#fff}
 </style></head><body>
 <div class="dark" id="home"><header class="wrap head"><a href="#home" class="logo"><span class="mark">✦</span><span>SAMIYAH <span>DIGITAL</span></span></a><nav class="nav"><a href="#home">Home</a><a href="#services">Services</a><a href="#industries">Industries</a><a href="#projects">Projects</a><a href="/about/">About</a></nav><div class="navright"><span class="ghost">EN ▾</span><a href="#" class="ghost" onclick="return showNote('Client Portal is planned for a later phase.')">Client Login</a><a href="#contact" class="pill">Start a Project ↗</a><button class="menu" onclick="document.querySelector('.mobile-nav').classList.toggle('open')" aria-label="Toggle menu">☰</button></div><button class="menu" onclick="document.querySelector('.mobile-nav').classList.toggle('open')" aria-label="Toggle menu">☰</button></header><nav class="mobile-nav"><a href="#home">Home</a><a href="#services">Services</a><a href="#industries">Industries</a><a href="#projects">Projects</a><a href="/about/">About</a><a href="#contact">Start a Project</a></nav>
 <div class="wrap hero"><div><span class="eyebrow"><i></i> ENTERPRISE TECHNOLOGY • AI • GLOBAL SOLUTIONS</span><h1>Empowering Global Enterprises<br>Through <em>Digital Innovation.</em></h1><p class="lead">Enterprise software, AI solutions, cybersecurity and digital infrastructure — designed to help complex organizations transform, connect and grow.</p><div class="actions"><a class="pill" href="#services">Explore Our Services ↗</a><a class="outline" href="#contact">Start Your Project ↗</a></div><div class="micro"><span class="dots"><i></i><i></i><i></i></span> Focused on international enterprises, institutions and multi-site organizations.</div></div>
