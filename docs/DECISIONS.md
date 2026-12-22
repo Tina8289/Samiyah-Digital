@@ -120,3 +120,12 @@
 - Header 搜索菜单首页和 About 页同步增加：孟加拉国（孟加拉语）、巴基斯坦（乌尔都语）、尼泊尔（尼泊尔语）、斯里兰卡（僧伽罗语、泰米尔语）、不丹（宗卡语）、马尔代夫（迪维希语）、阿富汗（达里语、普什图语）。
 - 印度国家选项不加入；与其他国家共享的语言（例如泰米尔语）保留并按所属国家标注。
 - 语言选择尝试第三方在线整页机器翻译，特殊小语种可能受供应商支持情况限制；未创建人工校对译文或独立本地化站点。
+
+
+## 2026-12-22 · Blog 顶部入口与未来自然搜索流量基础建设
+- 用户澄清博客目标：未来通过自动内容生成与发布获得 Google 等自然搜索流量（不是展示博客图标或第三方文章浏览）。
+- 首页、About 桌面与移动端导航新增 `Blog`，链接到新的 `/blog/` 栏目；保留既有导航与品牌三色设计。
+- 新增 `/blog/index.html` 博客中心：AI & Automation、Enterprise Software、Cybersecurity、Digital Transformation、Industry Solutions 分类；独立 SEO Title/Description/Canonical、Blog JSON-LD、文章列表和空状态。
+- 新增 `/blog/posts.json` 作为已审核发布文章索引，当前为空（不编造文章）；新增 `docs/SD-BLOG-001-seo-publishing-contract.md` 明确文章字段、审核闸门、HTML 页面、内链、站点地图、GSC/GA4 跟踪及未来自动化接口。
+- 此次只建设博客页面与自动发布对接规范；**尚未建立 CMS、自动写文/自动发布/索引自动化**，不得误报已上线这些能力。
+- 仅写入 Samiyah-Digital 独立仓库，不与卫浴、工程等业务混合。
