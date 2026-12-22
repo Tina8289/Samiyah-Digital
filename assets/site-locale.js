@@ -73,3 +73,63 @@ function start(){
 window.SDLocale={get,choose,chooseCode,apply,reflect,languages:LANG};
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
 })();
+
+// Digital site analytics, independent of locale selection.
+(function(){
+  'use strict';
+  if(location.hostname!=='digital.samiyahgroup.com'||window.sdMetricsReady)return;
+  window.sdMetricsReady=true;
+  const id='G-5TJDHNT6KJ', key='sd-analytics-v1';
+  function enable(){
+    window.dataLayer=window.dataLayer||[];
+    window.gtag=window.gtag||function(){window.dataLayer.push(arguments)};
+    const tag=document.createElement('script');
+    tag.async=true;
+    tag.src='https://www.googletagmanager.com/gtag/js?id='+id;
+    gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+    gtag('js',new Date());
+    gtag('config',id,{allow_google_signals:false,allow_ad_personalization_signals:false,cookie_domain:location.hostname,page_location:location.origin+location.pathname});
+    document.head.appendChild(tag);
+    document.addEventListener('click',function(e){
+      const a=e.target.closest('a[href^="https://wa.me/"]');
+      if(a)gtag('event','whatsapp_click',{send_to:id,page_path:location.pathname,placement:a.closest('footer')?'footer':a.closest('header,nav')?'navigation':'content'});
+    },true);
+  }
+  function mount(){
+    if(navigator.globalPrivacyControl)return;
+    let choice;
+    try{choice=localStorage.getItem(key)}catch{}
+    const panel=document.createElement('aside');
+    panel.setAttribute('aria-label','Analytics preferences');
+    panel.style.cssText='position:fixed;bottom:14px;left:14px;width:min(380px,calc(100vw - 28px));background:#fff;color:#102149;border:1px solid #d3dbee;border-radius:12px;box-shadow:0 8px 34px #14204724;padding:16px;font:14px/1.5 Arial;z-index:99999';
+    panel.textContent='May we use Google Analytics cookies to measure page visits and WhatsApp button clicks? You can change this in the footer.';
+    const buttons=document.createElement('div');
+    panel.appendChild(buttons);
+    for(const value of ['Allow','Decline']){
+      const b=document.createElement('button');
+      b.type='button';b.textContent=value;
+      b.style.cssText='cursor:pointer;border:1px solid #3454c4;color:#2646b5;background:white;border-radius:6px;padding:7px 15px;margin:10px 10px 0 0;font:600 14px Arial';
+      b.onclick=function(){
+        try{localStorage.setItem(key,value)}catch{}
+        panel.hidden=true;
+        if(value==='Allow'&&choice!=='Allow')enable();
+        if(value==='Decline'&&choice==='Allow'){
+          window['ga-disable-'+id]=true;
+          for(const name of ['_ga','_ga_'+id.slice(2)])document.cookie=name+'=; Max-Age=0; Path=/; Domain='+location.hostname;
+          location.reload();
+        }
+        choice=value;
+      };
+      buttons.appendChild(b);
+    }
+    panel.hidden=!!choice;
+    document.body.appendChild(panel);
+    const pref=document.createElement('button');
+    pref.type='button';pref.textContent='Analytics preferences';
+    pref.style.cssText='cursor:pointer;margin-left:12px;font:inherit;color:inherit;background:none;border:0;text-decoration:underline';
+    pref.onclick=function(){panel.hidden=false;buttons.firstChild.focus()};
+    (document.querySelector('footer .copyright')||document.querySelector('footer')||document.body).appendChild(pref);
+    if(choice==='Allow')enable();
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();
+})();
