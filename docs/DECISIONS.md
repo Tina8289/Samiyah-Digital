@@ -42,3 +42,9 @@
 - 保持顶部 Home / Services / Industries / Projects / About 五项不变；没有添加其他业务的销售权益和行业专属产品。
 - 图片暂采用第三方 Unsplash 远程示意素材，不是客户案例；正式上线需核对来源、许可、可访问性、加载性能并考虑改为自有托管资产。
 - 仅更新预览网站样式与内容，不代表实际完成服务能力、真实项目或客户数据。
+
+## 2026-12-22 · 全球企业定位与 About 正式文案
+- 用户批准改为面向国际市场和大型企业/跨国集团的英文定位：Enterprise Digital Transformation & AI Technology Solutions；首页主标题 Empowering Global Enterprises Through Digital Innovation.
+- 首页 About 增补国际企业级英文简介，强调 ERP/CRM/MES/WMS/SCM/OA、AI、网络安全、IT 基础设施及技术服务，保留原有项目流程内容。
+- 避免虚构员工规模、项目年限、客户名单、认证及可交付能力；以规划中的服务组合表述。
+- 本次仅修改 Samiyah-Digital 独立仓库及自动关联的预览站点，不修改其他业务网站。
