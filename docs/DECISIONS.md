@@ -85,3 +85,9 @@
 - 根据用户要求，使 HOW WE DELIVER 六个卡片的图片更接近聊天展示的六个主题方向：商务调研、方案规划、软件开发、质量测试、服务器部署、监控分析。
 - 聊天内动态图片无法直接取得原始文件/确切 URL，本次用相同场景方向的 Unsplash 图片替换（其中服务器部署图片继续保留原来的对应图片），不是保证与聊天展示的每张图片像素一致。
 - 未更改交付文案、模块顺序或六张卡片布局。正式使用前需核验图片许可、可用性及加载性能。
+
+## 2026-12-22 · Smart Education 原创配图上传
+- 用户确认将本对话生成的 AI 智慧教育教室图片上传到网站 Industry Solutions → Smart Education 卡片。
+- 已将对话生成图按网页卡片尺寸压缩为 WebP（360×203），上传至 Digital 仓库 `assets/smart-education-ai-classroom.webp`，并将首页图片地址替换为本站相对路径 `/assets/smart-education-ai-classroom.webp`。
+- 图片为 AI 生成的示意场景，不是真实客户项目；高分辨率原图可作为后续视觉资产存档。
+- Digital 独立仓库与 Vercel 预览部署已验证，未修改其他业务网站。
